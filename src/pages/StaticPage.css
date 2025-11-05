@@ -46,7 +46,7 @@
 
 .intro-text {
   font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 1.2rem;
   color: rgba(255, 255, 255, 0.8);
   line-height: 1.6;
@@ -77,7 +77,7 @@
 
 .static-content p {
   font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 1.05rem;
   color: rgba(255, 255, 255, 0.8);
   line-height: 1.7;
@@ -87,7 +87,7 @@
 .static-content ul,
 .static-content ol {
   font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
-  font-weight: 300;
+  font-weight: 400;
   font-size: 1.05rem;
   color: rgba(255, 255, 255, 0.8);
   line-height: 1.7;
