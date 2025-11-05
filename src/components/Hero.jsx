@@ -12,7 +12,7 @@ export default function Hero() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, ease: "easeOut" }}
         >
-          <h1 className="hero-title">Your heart beats — theirs answers.</h1>
+          <h1 className="hero-title">Two hearts. One rhythm.</h1>
           <motion.div 
             className="hero-description"
             initial={{ opacity: 0 }}

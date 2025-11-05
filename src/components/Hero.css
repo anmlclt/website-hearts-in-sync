@@ -102,7 +102,8 @@
 
 @media (max-width: 768px) {
   .hero {
-    padding: 1rem;
+    padding: 6rem 1rem 1rem;
+    min-height: calc(100vh - 4rem);
   }
   
   .hero-container {
@@ -119,6 +120,16 @@
   
   .hero-image img {
     max-width: 170px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding: 5rem 1rem 1rem;
+  }
+  
+  .hero-title {
+    font-size: 2rem;
   }
 }
 

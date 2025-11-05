@@ -10,12 +10,15 @@
 }
 
 .logo {
-  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
-  font-weight: 300;
-  font-size: 1.1rem;
-  color: white;
+  display: flex;
+  align-items: center;
   text-decoration: none;
-  letter-spacing: 0.02em;
+  transition: opacity 0.3s ease;
+}
+
+.logo-image {
+  height: 40px;
+  width: auto;
   transition: opacity 0.3s ease;
 }
 
@@ -28,8 +31,8 @@
     padding: 1.5rem 2rem;
   }
   
-  .logo {
-    font-size: 1rem;
+  .logo-image {
+    height: 32px;
   }
 }
 
