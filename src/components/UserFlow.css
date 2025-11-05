@@ -1,0 +1,112 @@
+.user-flow {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6rem 2rem;
+}
+
+.user-flow-content {
+  max-width: 900px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.flow-steps {
+  margin-top: 4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2.5rem;
+}
+
+.flow-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+
+.flow-number {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 300;
+  font-size: 3rem;
+  color: rgba(255, 255, 255, 0.3);
+  line-height: 1;
+  min-width: 80px;
+}
+
+.flow-content {
+  flex: 1;
+  padding-top: 0.5rem;
+}
+
+.flow-title {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 400;
+  font-size: 1.5rem;
+  color: white;
+  margin: 0 0 0.75rem 0;
+  letter-spacing: 0.01em;
+}
+
+.flow-description {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 300;
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.6;
+  margin: 0;
+}
+
+.flow-tagline {
+  text-align: center;
+  margin-top: 4rem;
+  padding-top: 4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.flow-tagline p {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 300;
+  font-size: 1.8rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin: 0;
+  font-style: italic;
+  letter-spacing: 0.02em;
+}
+
+@media (max-width: 768px) {
+  .user-flow {
+    padding: 4rem 1.5rem;
+  }
+  
+  .flow-steps {
+    gap: 2rem;
+  }
+  
+  .flow-step {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  
+  .flow-number {
+    font-size: 2rem;
+    min-width: auto;
+  }
+  
+  .flow-content {
+    padding-top: 0;
+  }
+  
+  .flow-title {
+    font-size: 1.3rem;
+  }
+  
+  .flow-description {
+    font-size: 1rem;
+  }
+  
+  .flow-tagline p {
+    font-size: 1.5rem;
+  }
+}
+

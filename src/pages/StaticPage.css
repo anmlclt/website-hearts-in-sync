@@ -1,0 +1,140 @@
+.static-page {
+  min-height: 100vh;
+  padding: 8rem 2rem 4rem;
+  position: relative;
+  z-index: 1;
+}
+
+.static-content {
+  max-width: 800px;
+  margin: 0 auto;
+  color: white;
+}
+
+.back-link {
+  display: inline-block;
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 300;
+  font-size: 0.95rem;
+  color: rgba(255, 255, 255, 0.7);
+  text-decoration: none;
+  margin-bottom: 2rem;
+  transition: color 0.3s ease;
+}
+
+.back-link:hover {
+  color: white;
+}
+
+.static-content h1 {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 300;
+  font-size: 3rem;
+  color: white;
+  margin: 0 0 1rem 0;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+.last-updated {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 300;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0 0 3rem 0;
+}
+
+.intro-text {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 300;
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.6;
+  margin: 0 0 3rem 0;
+}
+
+.static-content section {
+  margin-bottom: 3rem;
+}
+
+.static-content h2 {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 400;
+  font-size: 1.8rem;
+  color: white;
+  margin: 0 0 1rem 0;
+  letter-spacing: -0.01em;
+}
+
+.static-content h3 {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 400;
+  font-size: 1.3rem;
+  color: white;
+  margin: 1.5rem 0 0.75rem 0;
+  letter-spacing: 0;
+}
+
+.static-content p {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 300;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+  margin: 0 0 1rem 0;
+}
+
+.static-content ul,
+.static-content ol {
+  font-family: 'Helvetica Neue', 'Helvetica', 'Arial', sans-serif;
+  font-weight: 300;
+  font-size: 1.05rem;
+  color: rgba(255, 255, 255, 0.8);
+  line-height: 1.7;
+  margin: 0 0 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.static-content li {
+  margin-bottom: 0.5rem;
+}
+
+.static-content a {
+  color: rgba(255, 255, 255, 0.9);
+  text-decoration: underline;
+  transition: color 0.3s ease;
+}
+
+.static-content a:hover {
+  color: white;
+}
+
+.static-content strong {
+  font-weight: 400;
+  color: white;
+}
+
+@media (max-width: 768px) {
+  .static-page {
+    padding: 6rem 1.5rem 3rem;
+  }
+  
+  .static-content h1 {
+    font-size: 2.5rem;
+  }
+  
+  .static-content h2 {
+    font-size: 1.5rem;
+  }
+  
+  .static-content h3 {
+    font-size: 1.2rem;
+  }
+  
+  .static-content p,
+  .static-content ul,
+  .static-content ol {
+    font-size: 1rem;
+  }
+}
+
